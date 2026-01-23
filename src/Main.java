@@ -2,8 +2,10 @@ public class Main {
     public static void main(String[] args) {
         System.out.println("Sistema de Gestión de Taller FastFix v1.0");
         System.out.println("-----------------------------------------");
+       
+        GestorVehiculos gestorVehiculos = new GestorVehiculos();
 
-        // TODO: Alumno A debe inicializar aquí el gestor de vehículos
+        gestorVehiculos.solicitarDatos();
         
         // TODO: Alumno C debe inicializar aquí el inventario
 

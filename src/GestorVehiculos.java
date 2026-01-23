@@ -16,7 +16,7 @@ public class GestorVehiculos {
             
             
             
-            public static void main(String[] args) {
+            public static void solicitarDatos() {
                 int diaCita = rnd.nextInt(dia);
                 int horaCita = rnd.nextInt(hora);
                 int minutoCita = rnd.nextInt(minuto);
@@ -36,10 +36,10 @@ public class GestorVehiculos {
                System.out.println("Indique el modelo de su coche");
                modelo = sc.nextLine();
 
-                System.out.println("De acuerdo " + nombre + " tienes cita el dia " + diaCita + " A las " + horaCita + ":" + minutoCita);
+                System.out.println("\nDe acuerdo " + nombre + " tienes cita el dia " + diaCita + " A las " + horaCita + ":" + minutoCita);
 
 
-               sc.close();
+               
 
 
     }
