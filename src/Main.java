@@ -7,7 +7,7 @@ public class Main {
 
         gestorVehiculos.solicitarDatos();
         
-        // TODO: Alumno C debe inicializar aquí el inventario
+        // TODO: Alumno C debe inicializar aquí el inventari
 
         // TODO: Alumno B debe registrar una reparación de prueba
         
